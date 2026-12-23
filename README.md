@@ -6,6 +6,8 @@ Conversor entre real, dólar, euro, libra e bitcoin, feito com JavaScript puro.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
+**[Acesse online](https://kauacarrijo.github.io/currency-converter/)**
+
 ![Tela do projeto Convert Money](docs/preview.jpg)
 
 ## Funcionalidades
